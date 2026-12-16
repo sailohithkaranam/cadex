@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1054096717699",
+    "project_id": "cadexapp-e8c49",
+    "storage_bucket": "cadexapp-e8c49.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1054096717699:android:42035636a7fcc7614f68b6",
+        "android_client_info": {
+          "package_name": "com.example.cadex"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1054096717699-13pcnmicigq1hqadcisje7coutnpapg0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.cadex",
+            "certificate_hash": "a66302ae8ad0a19d25dee675a4f6e58db18ba713"
+          }
+        },
+        {
+          "client_id": "1054096717699-a8svnrlma54erbm61b7q7ndf1eiuvj9b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgZyl_b9CmVcjmY-xw--Aqwjci0TSJR_o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1054096717699-a8svnrlma54erbm61b7q7ndf1eiuvj9b.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

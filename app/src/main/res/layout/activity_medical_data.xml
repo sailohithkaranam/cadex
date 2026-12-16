@@ -1,0 +1,474 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    tools:context=".MedicalDataActivity">
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+        <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Medical Data"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="16dp"
+                android:layout_gravity="center_horizontal"
+                android:paddingBottom="4dp" />
+
+            <!-- Personal -->
+            <LinearLayout
+                android:id="@+id/headerPersonal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_rounded_dark"
+                android:padding="14dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="8dp"
+                android:elevation="2dp"
+                android:layout_marginBottom="1dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="A. Personal Information"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:textColor="#FFFFFF" />
+
+                <ImageView
+                    android:id="@+id/arrowPersonal"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@android:drawable/arrow_down_float"
+                    android:tint="#FFFFFF" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/contentPersonal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_rounded_dark"
+                android:elevation="4dp"
+                android:layout_marginBottom="6dp"
+                android:orientation="vertical"
+                android:padding="14dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Full Name: -" android:textColor="#E5E5E5" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Date of Birth: -" android:textColor="#E5E5E5" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Gender: -" android:textColor="#E5E5E5" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Blood Group: -" android:textColor="#E5E5E5" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Phone Number: -" android:textColor="#E5E5E5" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Address: -" android:textColor="#E5E5E5" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Occupation: -" android:textColor="#E5E5E5" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Religion: -" android:textColor="#E5E5E5" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Marital Status: -" android:textColor="#E5E5E5" />
+            </LinearLayout>
+
+            <!-- Physical -->
+            <LinearLayout
+                android:id="@+id/headerPhysical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_rounded_dark"
+                android:padding="14dp"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:elevation="2dp"
+                android:layout_marginBottom="1dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="B. Physical Details"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:textColor="#FFFFFF" />
+
+                <ImageView
+                    android:id="@+id/arrowPhysical"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@android:drawable/arrow_down_float"
+                    android:tint="#FFFFFF" />
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/contentPhysical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_rounded_dark"
+                android:elevation="4dp"
+                android:layout_marginBottom="6dp"
+                android:orientation="vertical"
+                android:padding="14dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Height: -" android:textColor="#E5E5E5" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Weight: -" android:textColor="#E5E5E5" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BMI: -" android:textColor="#E5E5E5" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Disabilities: -" android:textColor="#E5E5E5" />
+            </LinearLayout>
+
+            <!-- Emergency -->
+            <LinearLayout
+                android:id="@+id/headerEmergency"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_rounded_dark"
+                android:padding="14dp"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:elevation="2dp"
+                android:layout_marginBottom="1dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="C. Emergency Contacts"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:textColor="#FFFFFF" />
+
+                <ImageView
+                    android:id="@+id/arrowEmergency"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@android:drawable/arrow_down_float"
+                    android:tint="#FFFFFF" />
+            </LinearLayout>
+
+            <!-- Emergency -->
+            <LinearLayout
+                android:id="@+id/contentEmergency"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:background="@drawable/bg_rounded_dark"
+                android:elevation="4dp"
+                android:orientation="vertical"
+                android:padding="14dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Emergency Contact Name: -" android:textColor="#E5E5E5" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Relation to Emergency Contact: -" android:textColor="#E5E5E5" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Emergency Contact Number: -" android:textColor="#E5E5E5" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Secondary Emergency Contact Name: -" android:textColor="#E5E5E5" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Relation to Secondary Contact: -" android:textColor="#E5E5E5" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Secondary Emergency Contact Number: -" android:textColor="#E5E5E5" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/headerLifestyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_rounded_dark"
+                android:padding="14dp"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:elevation="2dp"
+                android:layout_marginBottom="1dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="D. Lifestyle Habits"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:textColor="#FFFFFF" />
+
+                <ImageView
+                    android:id="@+id/arrowLifestyle"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@android:drawable/arrow_down_float"
+                    android:tint="#FFFFFF" />
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/contentLifestyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_rounded_dark"
+                android:elevation="4dp"
+                android:layout_marginBottom="6dp"
+                android:orientation="vertical"
+                android:padding="14dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Smoking: -" android:textColor="#E5E5E5" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Drinking: -" android:textColor="#E5E5E5" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Previous Drug Use: -" android:textColor="#E5E5E5" />
+            </LinearLayout>
+
+            <!-- Allergies -->
+            <LinearLayout
+                android:id="@+id/headerAllergies"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_rounded_dark"
+                android:padding="14dp"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:elevation="2dp"
+                android:layout_marginBottom="1dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="E. Allergies &amp; Deficiencies"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:textColor="#FFFFFF" />
+
+                <ImageView
+                    android:id="@+id/arrowAllergies"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@android:drawable/arrow_down_float"
+                    android:tint="#FFFFFF" />
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/contentAllergies"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_rounded_dark"
+                android:elevation="4dp"
+                android:layout_marginBottom="6dp"
+                android:orientation="vertical"
+                android:padding="14dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Allergies: -" android:textColor="#E5E5E5" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Vitamin Deficiencies: -" android:textColor="#E5E5E5" />
+            </LinearLayout>
+
+            <!-- Conditions -->
+            <LinearLayout
+                android:id="@+id/headerConditions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_rounded_dark"
+                android:padding="14dp"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:elevation="2dp"
+                android:layout_marginBottom="1dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="F. Medical Conditions"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:textColor="#FFFFFF" />
+
+                <ImageView
+                    android:id="@+id/arrowConditions"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@android:drawable/arrow_down_float"
+                    android:tint="#FFFFFF" />
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/contentConditions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_rounded_dark"
+                android:elevation="4dp"
+                android:layout_marginBottom="6dp"
+                android:orientation="vertical"
+                android:padding="14dp">
+                <TextView android:text="Current Medical Conditions: -" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E5E5E5" />
+                <TextView android:text="Past Medical Conditions: -" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E5E5E5" />
+                <TextView android:text="Current Medications: -" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E5E5E5" />
+                <TextView android:text="Chronic Conditions: -" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E5E5E5" />
+                <TextView android:text="Thyroid Condition: -" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E5E5E5" />
+                <TextView android:text="Prone to Diabetes: -" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E5E5E5" />
+                <TextView android:text="Hypertension: -" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E5E5E5" />
+                <TextView android:text="Asthma: -" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E5E5E5" />
+            </LinearLayout>
+
+            <!-- History -->
+            <LinearLayout
+                android:id="@+id/headerHistory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_rounded_dark"
+                android:padding="14dp"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:elevation="2dp"
+                android:layout_marginBottom="1dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="G. Medical History"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:textColor="#FFFFFF" />
+
+                <ImageView
+                    android:id="@+id/arrowHistory"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@android:drawable/arrow_down_float"
+                    android:tint="#FFFFFF" />
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/contentHistory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_rounded_dark"
+                android:elevation="4dp"
+                android:layout_marginBottom="6dp"
+                android:orientation="vertical"
+                android:padding="14dp">
+                <TextView android:text="Previous Fractures: -" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E5E5E5" />
+                <TextView android:text="Previous Surgeries: -" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E5E5E5" />
+                <TextView android:text="Previous Vaccinations: -" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E5E5E5" />
+                <TextView android:text="Family Medical History: -" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E5E5E5" />
+                <TextView android:text="Anxiety / Depression History: -" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E5E5E5" />
+            </LinearLayout>
+
+            <!-- Insurance -->
+            <LinearLayout
+                android:id="@+id/headerInsurance"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_rounded_dark"
+                android:padding="14dp"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:elevation="2dp"
+                android:layout_marginBottom="1dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="H. Insurance &amp; Legal"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:textColor="#FFFFFF" />
+
+                <ImageView
+                    android:id="@+id/arrowInsurance"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@android:drawable/arrow_down_float"
+                    android:tint="#FFFFFF" />
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/contentInsurance"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_rounded_dark"
+                android:elevation="4dp"
+                android:layout_marginBottom="6dp"
+                android:orientation="vertical"
+                android:padding="14dp">
+                <TextView android:text="Insurance Data: -" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E5E5E5" />
+                <TextView android:text="Insurance Company Name: -" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E5E5E5" />
+                <TextView android:text="Policy Name: -" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E5E5E5" />
+                <TextView android:text="Policy ID: -" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E5E5E5" />
+                <TextView android:text="Registered Number for that Policy: -" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E5E5E5" />
+                <TextView android:text="Organ Donation Status: -" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E5E5E5" />
+            </LinearLayout>
+
+            <!-- Records -->
+            <LinearLayout
+                android:id="@+id/headerRecords"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_rounded_dark"
+                android:padding="14dp"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:elevation="2dp"
+                android:layout_marginBottom="1dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="I. Record Maintenance"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:textColor="#FFFFFF" />
+
+                <ImageView
+                    android:id="@+id/arrowRecords"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@android:drawable/arrow_down_float"
+                    android:tint="#FFFFFF" />
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/contentRecords"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_rounded_dark"
+                android:elevation="4dp"
+                android:layout_marginBottom="6dp"
+                android:orientation="vertical"
+                android:padding="14dp">
+                <TextView android:text="Last Date of Check-up: -" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E5E5E5" />
+                <TextView android:text="Last Date of Medical Record Update in App: -" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E5E5E5" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="end"
+                android:layout_marginTop="20dp"
+                android:paddingBottom="16dp">
+
+                <ImageButton
+                    android:id="@+id/btnDownloadPdf"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:layout_marginEnd="12dp"
+                    android:background="#15803D"
+                    android:padding="14dp"
+                    android:src="@android:drawable/stat_sys_download_done"
+                    android:tint="#FFFFFF" />
+
+                <ImageButton
+                    android:id="@+id/btnEditMedical"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:background="#1D4ED8"
+                    android:padding="14dp"
+                    android:src="@android:drawable/ic_menu_edit"
+                    android:tint="#FFFFFF" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

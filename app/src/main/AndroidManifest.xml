@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:ignore="CoarseFineLocation">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION" />
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"
+        android:usesCleartextTraffic="false"
+        tools:targetApi="31">
+        <activity
+            android:name=".HospitalManagerProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DoctorClaimActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HospitalAdapter"
+            android:exported="false" />
+        <activity
+            android:name=".AssignHospitalActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AssignedPatientModel"
+            android:exported="false" />
+        <activity
+            android:name=".AssignedPatientsAdapter"
+            android:exported="false" />
+        <activity
+            android:name=".AssignedPatientsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HospitalModel"
+            android:exported="false" />
+        <activity
+            android:name=".HospitalManagerDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SOSDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TrackingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HelperHistoryAdapter"
+            android:exported="false" />
+
+        <service
+            android:name=".EmergencyService"
+            android:exported="false"
+            android:foregroundServiceType="location" />
+
+        <activity
+            android:name=".DoctorPatientsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EditHelperProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HelperHistoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HelperProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SOSModel"
+            android:exported="false" />
+        <activity
+            android:name=".EmergencyAlertActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LocationHelper"
+            android:exported="false" />
+        <activity
+            android:name=".PatientProfileForDoctorActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DoctorsProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DoctorSearchActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DoctorHistoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HelperDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HospitalProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DoctorProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MyDoctorsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EditMedicalActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HistoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EmergencyDataActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MedicalDataActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MedicalFilesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EditProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SearchActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true" />
+        <activity
+            android:name=".SignupActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".DoctorDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PatientDashboard"
+            android:exported="false" />
+
+        <service
+            android:name=".MyFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+        <service
+            android:name=".FallDetectionService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="location|health"
+            android:stopWithTask="false" />
+    </application>
+
+</manifest>

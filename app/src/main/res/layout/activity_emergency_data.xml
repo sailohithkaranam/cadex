@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Emergency Data"
+            android:textColor="#FFFFFF"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <EditText
+            android:id="@+id/contactNameInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Emergency Contact Name"
+            android:background="@drawable/edittext_bg"
+            android:textColor="#000000"
+            android:textColorHint="#666666"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp" />
+
+        <EditText
+            android:id="@+id/contactNumberInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Emergency Contact Number"
+            android:inputType="phone"
+            android:maxLength="10"
+            android:digits="0123456789"
+            android:background="@drawable/edittext_bg"
+            android:textColor="#000000"
+            android:textColorHint="#666666"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp" />
+
+        <EditText
+            android:id="@+id/contactAddressInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Emergency Contact Address"
+            android:background="@drawable/edittext_bg"
+            android:textColor="#000000"
+            android:textColorHint="#666666"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp" />
+
+        <EditText
+            android:id="@+id/relationInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Relation to Emergency Contact"
+            android:background="@drawable/edittext_bg"
+            android:textColor="#000000"
+            android:textColorHint="#666666"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp" />
+
+        <EditText
+            android:id="@+id/addressInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Address of Patient"
+            android:background="@drawable/edittext_bg"
+            android:textColor="#000000"
+            android:textColorHint="#666666"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp" />
+
+        <EditText
+            android:id="@+id/occupationInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Patient's Occupation"
+            android:background="@drawable/edittext_bg"
+            android:textColor="#000000"
+            android:textColorHint="#666666"
+            android:padding="16dp"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/saveEmergencyBtn"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Save Emergency Data"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/bg_rounded_dark" />
+
+    </LinearLayout>
+</ScrollView>

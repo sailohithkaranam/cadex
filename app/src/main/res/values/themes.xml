@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.Cadex" parent="Theme.MaterialComponents.DayNight.NoActionBar"></style>
+
+    <style name="Theme.Cadex" parent="Base.Theme.Cadex">
+        <item name="android:windowSplashScreenBackground">@android:color/transparent</item>
+    </style>
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MaterialComponents.DayNight.NoActionBar" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.MaterialComponents.DayNight.NoActionBar" parent="Base.Theme.MaterialComponents.DayNight.NoActionBar" />
+
+    <!-- ADD THIS -->
+
+</resources>

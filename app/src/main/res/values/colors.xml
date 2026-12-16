@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand / Primary -->
+    <color name="primary">#2563EB</color>
+    <color name="primary_dark">#1D4ED8</color>
+    <color name="primary_light">#DBEAFE</color>
+
+    <!-- Accent / Success / Alert -->
+    <color name="accent">#10B981</color>
+    <color name="warning">#F59E0B</color>
+    <color name="danger">#EF4444</color>
+
+    <!-- Neutrals -->
+    <color name="background">#F6F8FB</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="border">#E5E7EB</color>
+    <color name="text_primary">#111111</color>
+    <color name="text_secondary">#6B7280</color>
+
+    <!-- Medical Status -->
+    <color name="healthy">#22C55E</color>
+    <color name="critical">#DC2626</color>
+    <color name="info">#0EA5E9</color>
+</resources>
